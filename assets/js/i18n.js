@@ -19,7 +19,7 @@ const RTL_LANGS = ["ar"];
 
 class I18nManager {
   constructor() {
-    const stored = localStorage.getItem("preferred-language");
+    let stored = null; try { stored = localStorage.getItem("preferred-language"); } catch (_) {}
     const supported = LANGS.map((l) => l.code);
     this.currentLang = supported.includes(stored) ? stored : "en";
   }
@@ -48,7 +48,7 @@ class I18nManager {
 
   switchLanguage(lang) {
     this.currentLang = lang;
-    localStorage.setItem("preferred-language", lang);
+    try { localStorage.setItem("preferred-language", lang); } catch (_) {}
     document.querySelectorAll(".lang-select").forEach((sel) => {
       sel.value = lang;
     });
