@@ -37,6 +37,11 @@
   ]
 }
 </script>
+<link rel="icon" href="assets/images/alsabuni.ico">
+<link rel="canonical" href="https://www.sabuniemmanuelc.com/">
+<meta name="theme-color" content="#0D1117">
+<script src="assets/js/theme.js"></script>
+<link rel="preload" as="image" href="assets/images/executive-workspace.webp">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -45,7 +50,7 @@
 
 <nav class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a href="#home" class="nav-brand">EMMANUEL <span>SABUNI</span></a>
+    <a href="#home" class="nav-brand">Emmanuel Sabuni</a>
     <ul class="nav-links">
       <li><a href="#about" data-i18n="nav_about">About</a></li>
       <li><a href="#research" data-i18n="nav_research">Research</a></li>
@@ -56,20 +61,19 @@
       <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <a class="nav-icon-link" href="https://github.com/sabuniemmanuelc" target="_blank" rel="noopener">GitHub</a>
-      <a class="nav-icon-link" href="https://www.linkedin.com/in/sabuniemmanuelc" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="nav-icon-link" href="assets/files/SabuniEmmanuelResume.pdf" target="_blank" rel="noopener" data-i18n="nav_cv">CV</a>
+      <a class="btn btn-primary nav-book" href="booking.html" data-i18n="nav_book">Book a consultation</a>
       <select class="lang-select" aria-label="Select language"></select>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" type="button">
         <svg id="themeIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
       </button>
-      <button class="nav-menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" type="button">
+      <button class="nav-menu-btn" id="menuBtn" aria-controls="mobilePanel" aria-label="Open menu" aria-expanded="false" type="button">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
     </div>
   </div>
   <div class="wrap">
     <div class="mobile-panel" id="mobilePanel">
+      <a href="booking.html" class="mobile-book" data-i18n="nav_book">Book a consultation</a>
       <a href="#about" data-i18n="nav_about">About</a>
       <a href="#research" data-i18n="nav_research">Research</a>
       <a href="#projects" data-i18n="nav_projects">Projects</a>
@@ -85,143 +89,75 @@
 
 <!-- ================= HERO ================= -->
 <section class="hero" id="home">
-  <div class="hero-bg-grid" aria-hidden="true"></div>
+  <div class="hero-background" aria-hidden="true"></div>
   <div class="wrap hero-inner">
-    <div>
-      <span class="eyebrow"><span class="dot"></span><span data-i18n="hero_eyebrow">Based in Lusaka, Zambia · open to collaborations</span></span>
-      <h1>Emmanuel Sabuni</h1>
+    <div class="hero-copy">
       <div class="hero-roles">
         <span data-i18n="hero_role_ai">AI Researcher</span>
         <span data-i18n="hero_role_fin">Financial Engineer</span>
-        <span data-i18n="hero_role_swe">Software &amp; Data Engineer</span>
+        <span data-i18n="hero_role_consultant">Technology Consultant</span>
       </div>
-      <p class="lede" data-i18n="hero_lede">I design production-ready systems and research-grade models that solve real problems across finance, agriculture, and local businesses — combining reproducible research with engineering pragmatism, from backtests and notebooks to secure APIs and deployed platforms.</p>
+      <h1><span data-i18n="hero_title_start">Turning complex problems into</span> <em data-i18n="hero_title_accent">intelligent solutions.</em></h1>
+      <p class="lede" data-i18n="hero_executive_lede">Bridging artificial intelligence, quantitative finance and software engineering to solve complex research and business problems.</p>
       <div class="hero-actions">
-        <a href="#research" class="btn btn-primary" data-i18n="btn_explore_research">Explore research</a>
-        <a href="#projects" class="btn btn-outline" data-i18n="btn_view_projects">View projects</a>
-        <a href="assets/files/SabuniEmmanuelResume.pdf" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="btn_download_cv">Download CV ↓</a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <div class="hero-visual-frame">
-        <svg viewBox="0 0 480 380" role="img" aria-labelledby="heroSvgTitle">
-          <title id="heroSvgTitle">Diagram of data flowing through AI models into risk analysis and financial decisions</title>
-          <defs>
-            <marker id="hArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M2 1L8 5L2 9" fill="none" stroke="var(--border-strong)" stroke-width="1.4"/>
-            </marker>
-          </defs>
-          <g font-family="IBM Plex Mono, monospace" font-size="11">
-            <rect x="24" y="30" width="96" height="40" rx="7" fill="none" stroke="#2B3B4C"/>
-            <text x="72" y="54" text-anchor="middle" fill="var(--text-2)">DATA</text>
-
-            <rect x="24" y="110" width="96" height="40" rx="7" fill="none" stroke="#4DA3FF"/>
-            <text x="72" y="134" text-anchor="middle" fill="#4DA3FF">AI MODELS</text>
-
-            <rect x="24" y="190" width="96" height="40" rx="7" fill="none" stroke="#8B7CFF"/>
-            <text x="72" y="214" text-anchor="middle" fill="#8B7CFF">RISK</text>
-
-            <rect x="24" y="270" width="96" height="40" rx="7" fill="none" stroke="#2EC4A6"/>
-            <text x="72" y="294" text-anchor="middle" fill="#2EC4A6">FINANCE</text>
-
-            <rect x="240" y="150" width="120" height="44" rx="7" fill="none" stroke="var(--text)"/>
-            <text x="300" y="176" text-anchor="middle" fill="var(--text)">DECISIONS</text>
-
-            <line x1="72" y1="70" x2="72" y2="108" stroke="var(--border-strong)" marker-end="url(#hArrow)"/>
-            <line x1="72" y1="150" x2="72" y2="188" stroke="var(--border-strong)" marker-end="url(#hArrow)"/>
-            <line x1="72" y1="230" x2="72" y2="268" stroke="var(--border-strong)" marker-end="url(#hArrow)"/>
-
-            <path d="M120 130 C 190 150, 200 165, 238 168" fill="none" stroke="#4DA3FF" opacity="0.55" marker-end="url(#hArrow)"/>
-            <path d="M120 210 C 190 200, 200 190, 238 180" fill="none" stroke="#8B7CFF" opacity="0.55" marker-end="url(#hArrow)"/>
-            <path d="M120 290 C 190 250, 200 210, 238 192" fill="none" stroke="#2EC4A6" opacity="0.55" marker-end="url(#hArrow)"/>
-
-            <text x="300" y="230" text-anchor="middle" fill="var(--text-3)" font-size="10">Sharpe · VaR · ESG</text>
-            <text x="300" y="248" text-anchor="middle" fill="var(--text-3)" font-size="10">PPO · HMM · NLP</text>
-          </g>
-        </svg>
-      </div>
-      <div class="hero-visual-caption">
-        <span data-i18n="hero_caption_fig">fig. 01 — research → decision pipeline</span>
-        <span>μ · σ · Sharpe</span>
+        <a href="booking.html" class="btn btn-primary" data-i18n="nav_book">Book a consultation</a>
+        <a href="#projects" class="btn btn-outline" data-i18n="hero_explore_work">Explore my work</a>
+        <a href="assets/files/SabuniEmmanuelResume.pdf" target="_blank" rel="noopener" class="btn btn-ghost" data-i18n="btn_download_cv">Download CV</a>
       </div>
     </div>
   </div>
 </section>
-
-<!-- ================= STATS ================= -->
 <div class="stats">
   <div class="wrap stats-grid">
-    <div class="stat">
-      <div class="stat-value">PhD (c)</div>
-      <div class="stat-label" data-i18n="stat_phd_label">AI &amp; Machine Learning, ESSUTM</div>
-    </div>
-    <div class="stat">
-      <div class="stat-value">MSc</div>
-      <div class="stat-label" data-i18n="stat_msc_label">Financial Engineering, WorldQuant, 2024</div>
-    </div>
-    <div class="stat">
-      <div class="stat-value">06</div>
-      <div class="stat-label" data-i18n="stat_projects_label">Featured engineering &amp; research projects</div>
-    </div>
-    <div class="stat">
-      <div class="stat-value">02</div>
-      <div class="stat-label" data-i18n="stat_honours_label">National / international research honours</div>
-    </div>
+    <div class="stat"><span class="stat-value" data-i18n="stat_candidate">PhD candidate</span><span class="stat-label" data-i18n="stat_phd_label">AI &amp; Machine Learning, ESSUTM</span></div>
+    <div class="stat"><span class="stat-value">MSc</span><span class="stat-label" data-i18n="stat_msc_label">Financial Engineering, WorldQuant, 2024</span></div>
+    <div class="stat"><span class="stat-value">BSc</span><span class="stat-label" data-i18n="stat_bsc_label">Computer Science, Copperbelt University</span></div>
   </div>
 </div>
 
-<!-- ================= ABOUT ================= -->
-<section id="about">
-  <div class="wrap about-grid">
-    <div>
-      <div class="about-photo">
-        <img src="assets/images/profile.jpeg" alt="Emmanuel Sabuni">
-        <div class="corner-tag"><span>LUSAKA, ZM</span><span>ES / 2026</span></div>
-      </div>
-    </div>
-    <div class="about-text">
-      <span class="label" data-i18n="about_label">ABOUT</span>
-      <h2 style="margin-top:14px;margin-bottom:22px;font-size:clamp(24px,3vw,32px);" data-i18n="about_heading">Research deeply. Engineer rigorously.</h2>
-      <p data-i18n="about_p1">I'm a software &amp; data engineer with a Master's in Financial Engineering and a background building production systems and research projects. I've built inventory &amp; invoicing platforms for SMEs, courier systems, and deep reinforcement learning agents for portfolio optimization.</p>
-      <p data-i18n="about_p2">I focus on reproducible research, clear engineering, and delivering measurable impact — preferring concrete metrics like Sharpe ratio, ROI, and latency over vague claims of success.</p>
-      <div class="pill-group">
-        <span class="pill">Python</span>
-        <span class="pill">JavaScript</span>
-        <span class="pill">React</span>
-        <span class="pill">PHP / MySQL</span>
-        <span class="pill">Spring Boot</span>
-        <span class="pill">Machine Learning</span>
-        <span class="pill">Deep RL</span>
-        <span class="pill">Stochastic Modeling</span>
-      </div>
-      <div class="approach-box">
-        <span class="label" data-i18n="approach_label">APPROACH</span>
-        <p data-i18n="approach_text">I combine rigorous research methods with engineering pragmatism — from reproducible notebooks and backtests to secure API design and production deployment. I document decisions, share code, and prefer clear metrics (Sharpe, ROI, latency) to evaluate outcomes.</p>
-      </div>
-    </div>
-  </div>
-
+<section id="expertise" class="expertise">
   <div class="wrap">
-    <div class="tech-grid">
-      <div class="tech-col">
-        <h4 data-i18n="tech_languages">LANGUAGES</h4>
-        <ul><li>Python</li><li>JavaScript</li><li>PHP</li><li>HTML / CSS</li></ul>
+    <div class="section-head"><h2 data-i18n="expertise_heading">Expertise</h2></div>
+    <div class="cap-grid">
+      <div class="cap-card c-ai">
+        <h3 data-i18n="cap_ai_title">Artificial Intelligence &amp; Research</h3>
+        <ul>
+          <li data-i18n="cap_ai_1">Machine Learning</li>
+          <li data-i18n="cap_ai_2">Deep Reinforcement Learning</li>
+          <li data-i18n="cap_ai_3">Time-Series Forecasting</li>
+          <li data-i18n="cap_ai_4">Intelligent Decision Systems</li>
+          <li data-i18n="cap_ai_5">Explainable AI</li>
+        </ul>
       </div>
-      <div class="tech-col">
-        <h4 data-i18n="tech_ai_ml">AI / ML</h4>
-        <ul><li>Machine Learning</li><li>Deep Reinforcement Learning</li><li>PyTorch</li><li>NLP</li><li>Scikit-learn</li></ul>
+      <div class="cap-card c-fin">
+        <h3 data-i18n="cap_fin_title">Financial Engineering</h3>
+        <ul>
+          <li data-i18n="cap_fin_1">Quantitative Finance</li>
+          <li data-i18n="cap_fin_2">Portfolio Optimization</li>
+          <li data-i18n="cap_fin_3">Financial Risk Modeling</li>
+          <li data-i18n="cap_fin_4">Sustainable Finance</li>
+          <li data-i18n="cap_fin_5">Stochastic Processes</li>
+        </ul>
       </div>
-      <div class="tech-col">
-        <h4 data-i18n="tech_data">DATA</h4>
-        <ul><li>Pandas</li><li>NumPy</li><li>MySQL</li><li>Data Cleaning &amp; Preprocessing</li><li>Data Visualization</li></ul>
+      <div class="cap-card c-eng">
+        <h3 data-i18n="cap_eng_title">Software &amp; Data Engineering</h3>
+        <ul>
+          <li data-i18n="cap_eng_1">ETL/ELT Pipelines</li>
+          <li data-i18n="cap_eng_2">Enterprise Applications</li>
+          <li data-i18n="cap_eng_3">Cloud Architecture</li>
+          <li data-i18n="cap_eng_4">API Development</li>
+          <li data-i18n="cap_eng_5">Business Intelligence</li>
+        </ul>
       </div>
-      <div class="tech-col">
-        <h4 data-i18n="tech_engineering">ENGINEERING</h4>
-        <ul><li>React</li><li>Spring Boot</li><li>Flutter</li><li>REST APIs</li></ul>
-      </div>
-      <div class="tech-col">
-        <h4 data-i18n="tech_finance">FINANCE</h4>
-        <ul><li>Stochastic Modeling</li><li>Derivative Pricing</li><li>Portfolio Management</li><li>Risk Management</li></ul>
+      <div class="cap-card c-res">
+        <h3 data-i18n="cap_res_title">Technology &amp; Business Leadership</h3>
+        <ul>
+          <li data-i18n="cap_res_1">Technology Entrepreneurship</li>
+          <li data-i18n="cap_res_2">Digital Transformation</li>
+          <li data-i18n="cap_res_3">Technology Consulting</li>
+          <li data-i18n="cap_res_4">Product Development</li>
+          <li data-i18n="cap_res_5">Business Strategy</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -236,52 +172,9 @@
       <p data-i18n="research_sub">Selected work spanning deep reinforcement learning for portfolio allocation, ESG-aware finance, and applied simulation for agriculture.</p>
     </div>
 
-    <div class="cap-grid" style="margin-bottom:64px;">
-      <div class="cap-card c-ai">
-        <div class="cap-num">01</div>
-        <h3 data-i18n="cap_ai_title">Artificial Intelligence</h3>
-        <ul>
-          <li data-i18n="cap_ai_1">Machine Learning</li>
-          <li data-i18n="cap_ai_2">Deep Learning</li>
-          <li data-i18n="cap_ai_3">Natural Language Processing</li>
-          <li data-i18n="cap_ai_4">Deep Reinforcement Learning</li>
-        </ul>
-      </div>
-      <div class="cap-card c-fin">
-        <div class="cap-num">02</div>
-        <h3 data-i18n="cap_fin_title">Quantitative Finance</h3>
-        <ul>
-          <li data-i18n="cap_fin_1">Portfolio Optimization</li>
-          <li data-i18n="cap_fin_2">Risk Management</li>
-          <li data-i18n="cap_fin_3">Financial Modeling</li>
-          <li data-i18n="cap_fin_4">Stochastic Modeling</li>
-        </ul>
-      </div>
-      <div class="cap-card c-eng">
-        <div class="cap-num">03</div>
-        <h3 data-i18n="cap_eng_title">Software Engineering</h3>
-        <ul>
-          <li data-i18n="cap_eng_1">Python &amp; JavaScript</li>
-          <li data-i18n="cap_eng_2">React &amp; Spring Boot</li>
-          <li data-i18n="cap_eng_3">REST APIs</li>
-          <li data-i18n="cap_eng_4">Databases</li>
-        </ul>
-      </div>
-      <div class="cap-card c-res">
-        <div class="cap-num">04</div>
-        <h3 data-i18n="cap_res_title">Research Systems</h3>
-        <ul>
-          <li data-i18n="cap_res_1">Simulation &amp; backtesting</li>
-          <li data-i18n="cap_res_2">Statistical analysis</li>
-          <li data-i18n="cap_res_3">Economic feasibility modeling</li>
-          <li data-i18n="cap_res_4">Reproducible research</li>
-        </ul>
-      </div>
-    </div>
-
     <div class="research-list">
       <article class="research-card">
-        <div class="research-idx">RESEARCH<br>/ 01</div>
+        
         <div class="research-body">
           <h3 data-i18n="research_1_title">Enhancing Dynamic Portfolio Allocation with Deep Reinforcement Learning</h3>
           <p class="abstract" data-i18n="research_1_abstract">A PPO-based reinforcement learning agent for dynamic portfolio allocation, combined with a Hidden Markov Model for market-regime detection, evaluated through robust backtesting against standard benchmarks.</p>
@@ -295,30 +188,30 @@
         </div>
       </article>
       <article class="research-card">
-        <div class="research-idx">RESEARCH<br>/ 02</div>
+        
         <div class="research-body">
           <h3 data-i18n="research_2_title">AI-Enhanced Sustainable Finance</h3>
-          <p class="abstract" data-i18n="research_2_abstract">Integrating ESG scoring, sentiment analysis, and regulatory-risk forecasting into a climate-aware approach to financial risk modeling.</p>
+          <p class="abstract" data-i18n="research_2_abstract">Research in progress on climate-aware portfolio risk. Concept preview illustrates carbon-intensity uncertainty and delayed disclosures.</p>
           <div class="tag-row">
-            <span class="tag">NLP</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">ESG</span>
+            <span class="tag">Climate risk</span><span class="tag">Carbon intensity</span><span class="tag">RL</span><span class="tag">ESG</span>
           </div>
           <div class="research-meta">
             <span class="research-status" data-i18n="research_status_working">Working Project</span>
-            <div class="research-links"><a href="https://github.com/sabuniemmanuelc/sustainable-finance" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div>
+            <div class="research-links"></div>
           </div>
         </div>
       </article>
       <article class="research-card">
-        <div class="research-idx">RESEARCH<br>/ 03</div>
+        
         <div class="research-body">
           <h3 data-i18n="research_3_title">AI-Powered Hydroponic Farming Feasibility</h3>
-          <p class="abstract" data-i18n="research_3_abstract">A simulation-based feasibility study combining agent-based modeling with NPV/ROI economic analysis and climate-aware AI modules for small-scale hydroponic farming.</p>
+          <p class="abstract" data-i18n="research_3_abstract">Hydroponic simulation and financial feasibility modelling with NPV/ROI analysis. Baseline implemented; climate-aware AI planned.</p>
           <div class="tag-row">
-            <span class="tag">SimPy</span><span class="tag">NumPy</span><span class="tag">Agent-based modeling</span>
+            <span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Plotly</span>
           </div>
           <div class="research-meta">
             <span class="research-status" data-i18n="research_status_working">Working Project</span>
-            <div class="research-links"><a href="https://github.com/sabuniemmanuelc/hydroponics-sim" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div>
+            <div class="research-links"><a href="https://github.com/sabuniemmanuelc/ai-hydroponics" target="_blank" rel="noopener" data-i18n="link_private_repo">Private repository</a></div>
           </div>
         </div>
       </article>
@@ -339,35 +232,35 @@
             <line x1="584" y1="280" x2="868" y2="280"/>
           </g>
 
-          <circle cx="520" cy="280" r="64" fill="none" stroke="#4DA3FF" stroke-width="1.2"/>
+          <circle cx="520" cy="280" r="64" fill="none" stroke="var(--accent)" stroke-width="1.2"/>
           <text x="520" y="276" text-anchor="middle" fill="var(--text)" font-size="14" data-i18n="map_ai">AI +</text>
           <text x="520" y="294" text-anchor="middle" fill="var(--text)" font-size="14" data-i18n="map_finance">FINANCE</text>
 
-          <g fill="none" stroke="#8B7CFF" stroke-width="1">
+          <g fill="none" stroke="var(--research)" stroke-width="1">
             <rect x="436" y="43" width="168" height="34" rx="17"/>
-            <text x="520" y="64" text-anchor="middle" fill="#8B7CFF" font-size="12.5" data-i18n="map_ml">Machine Learning</text>
+            <text x="520" y="64" text-anchor="middle" fill="var(--research)" font-size="12.5" data-i18n="map_ml">Machine Learning</text>
           </g>
-          <g fill="none" stroke="#8B7CFF" stroke-width="1">
+          <g fill="none" stroke="var(--research)" stroke-width="1">
             <rect x="394" y="483" width="252" height="34" rx="17"/>
-            <text x="520" y="504" text-anchor="middle" fill="#8B7CFF" font-size="12.5" data-i18n="map_drl">Deep Reinforcement Learning</text>
+            <text x="520" y="504" text-anchor="middle" fill="var(--research)" font-size="12.5" data-i18n="map_drl">Deep Reinforcement Learning</text>
           </g>
 
-          <g fill="none" stroke="#2EC4A6" stroke-width="1">
+          <g fill="none" stroke="var(--finance)" stroke-width="1">
             <rect x="145" y="103" width="190" height="34" rx="17"/>
-            <text x="240" y="124" text-anchor="middle" fill="#2EC4A6" font-size="12.5" data-i18n="map_sustainable">Sustainable Finance</text>
+            <text x="240" y="124" text-anchor="middle" fill="var(--finance)" font-size="12.5" data-i18n="map_sustainable">Sustainable Finance</text>
           </g>
-          <g fill="none" stroke="#2EC4A6" stroke-width="1">
+          <g fill="none" stroke="var(--finance)" stroke-width="1">
             <rect x="175" y="423" width="130" height="34" rx="17"/>
-            <text x="240" y="444" text-anchor="middle" fill="#2EC4A6" font-size="12.5" data-i18n="map_climate">Climate Risk</text>
+            <text x="240" y="444" text-anchor="middle" fill="var(--finance)" font-size="12.5" data-i18n="map_climate">Climate Risk</text>
           </g>
 
-          <g fill="none" stroke="#4DA3FF" stroke-width="1">
+          <g fill="none" stroke="var(--accent)" stroke-width="1">
             <rect x="730" y="103" width="140" height="34" rx="17"/>
-            <text x="800" y="124" text-anchor="middle" fill="#4DA3FF" font-size="12.5" data-i18n="map_esg">ESG Analytics</text>
+            <text x="800" y="124" text-anchor="middle" fill="var(--accent)" font-size="12.5" data-i18n="map_esg">ESG Analytics</text>
           </g>
-          <g fill="none" stroke="#4DA3FF" stroke-width="1">
+          <g fill="none" stroke="var(--accent)" stroke-width="1">
             <rect x="697" y="423" width="206" height="34" rx="17"/>
-            <text x="800" y="444" text-anchor="middle" fill="#4DA3FF" font-size="12.5" data-i18n="map_portfolio">Portfolio Optimization</text>
+            <text x="800" y="444" text-anchor="middle" fill="var(--accent)" font-size="12.5" data-i18n="map_portfolio">Portfolio Optimization</text>
           </g>
 
           <g fill="none" stroke="#E45B5B" stroke-width="1">
@@ -389,66 +282,137 @@
   <div class="wrap">
     <div class="section-head">
       <span class="label" data-i18n="projects_label">FEATURED PROJECTS</span>
-      <h2 data-i18n="projects_heading">Engineering shipped, end to end.</h2>
+      <h2 data-i18n="projects_heading">Engineering and research in practice.</h2>
       <p data-i18n="projects_sub">Click through to GitHub for source, or open the research paper for the DRL portfolio work.</p>
     </div>
 
+    <div class="project-filters" role="group" aria-label="Filter projects">
+      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filter_all">All projects</button>
+      <button type="button" class="filter-btn" data-filter="research" aria-pressed="false" data-i18n="filter_research">Research &amp; AI</button>
+      <button type="button" class="filter-btn" data-filter="engineering" aria-pressed="false" data-i18n="filter_engineering">Engineering</button>
+    </div>
     <div class="projects-grid">
 
-      <article class="project-card">
-        <div class="project-top"><span class="project-idx">PROJECT / 01</span><span class="project-role" data-i18n="proj_1_role">Designer &amp; Developer</span></div>
+      <article class="project-card" data-category="engineering">
+        <div class="project-top"><span class="project-role" data-i18n="proj_1_role">Designer &amp; Developer</span></div>
         <h3 data-i18n="proj_1_title">Personal Portfolio Site</h3>
         <p class="desc" data-i18n="proj_1_desc">Personal website outlining skills, experience, projects and education.</p>
-        <div class="project-viz"><svg viewBox="0 0 300 60"><rect x="4" y="8" width="292" height="44" rx="6" fill="none" stroke="#2B3B4C"/><line x1="4" y1="24" x2="296" y2="24" stroke="#2B3B4C"/><rect x="14" y="32" width="60" height="12" rx="2" fill="none" stroke="#4DA3FF"/><rect x="84" y="32" width="60" height="12" rx="2" fill="none" stroke="#4DA3FF"/><rect x="154" y="32" width="60" height="12" rx="2" fill="none" stroke="#4DA3FF"/></svg></div>
+        <div class="project-thumb"><img src="assets/images/projects/personal-portfolio-thumbnail.webp" alt="Screenshot of Emmanuel Sabuni’s personal portfolio homepage" width="1600" height="900" loading="lazy" decoding="async"></div>
         <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
-        <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/portfolio_v1" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div></div>
+        <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/alsabuni" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div></div>
       </article>
 
-      <article class="project-card">
-        <div class="project-top"><span class="project-idx">PROJECT / 02</span><span class="project-role" data-i18n="proj_2_role">Full-stack</span></div>
+      <article class="project-card" data-category="engineering">
+        <div class="project-top"><span class="project-role" data-i18n="proj_2_role">Full-stack</span></div>
         <h3 data-i18n="proj_2_title">Shoe Boutique POS &amp; Order System</h3>
         <p class="desc" data-i18n="proj_2_desc">Inventory management, SMS order updates, Excel/PDF exports, order tracking and QR codes.</p>
-        <div class="project-viz"><svg viewBox="0 0 300 60"><rect x="10" y="10" width="16" height="40" fill="none" stroke="#2EC4A6"/><rect x="34" y="20" width="16" height="30" fill="none" stroke="#2EC4A6"/><rect x="58" y="4" width="16" height="46" fill="none" stroke="#2EC4A6"/><rect x="82" y="26" width="16" height="24" fill="none" stroke="#2EC4A6"/><line x1="120" y1="50" x2="290" y2="50" stroke="#2B3B4C"/><line x1="120" y1="10" x2="120" y2="50" stroke="#2B3B4C"/></svg></div>
+        <div class="project-thumb"><img src="assets/images/projects/shoe-boutique-pos-thumbnail.webp" alt="Shoe Boutique point-of-sale interface with demonstration products and a sample shopping cart" width="1600" height="900" loading="lazy" decoding="async"></div>
         <div class="tag-row"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Twilio</span></div>
         <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/shoe-boutique-system" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div></div>
       </article>
 
-      <article class="project-card">
-        <div class="project-top"><span class="project-idx">PROJECT / 03</span><span class="project-role" data-i18n="proj_3_role">System Architect</span></div>
+      <article class="project-card" data-category="engineering">
+        <div class="project-top"><span class="project-role" data-i18n="proj_3_role">System Architect</span></div>
         <h3 data-i18n="proj_3_title">National Courier System</h3>
-        <p class="desc" data-i18n="proj_3_desc">React frontend, Spring Boot backend, and Flutter mobile apps for parcel routing and tracking.</p>
-        <div class="project-viz"><svg viewBox="0 0 300 60"><rect x="8" y="20" width="60" height="20" rx="4" fill="none" stroke="#4DA3FF"/><rect x="120" y="20" width="60" height="20" rx="4" fill="none" stroke="#4DA3FF"/><rect x="232" y="20" width="60" height="20" rx="4" fill="none" stroke="#4DA3FF"/><line x1="68" y1="30" x2="120" y2="30" stroke="#2B3B4C"/><line x1="180" y1="30" x2="232" y2="30" stroke="#2B3B4C"/></svg></div>
+        <p class="desc" data-i18n="proj_3_desc">Zambia-focused intercity parcel routing, pickup points and tracking. Reconstructed design concept; original source unavailable.</p>
+        <div class="project-thumb"><img src="assets/images/projects/national-courier-system-thumbnail.webp" alt="Reconstructed Zambian courier operations dashboard concept with demonstration data" width="1600" height="900" loading="lazy" decoding="async"></div>
         <div class="tag-row"><span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">Flutter</span></div>
-        <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/national-courier" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div></div>
+        <div class="project-foot"></div>
       </article>
 
-      <article class="project-card">
-        <div class="project-top"><span class="project-idx">PROJECT / 04</span><span class="project-role" data-i18n="proj_4_role">Researcher / Author</span></div>
+      <article class="project-card" data-category="research">
+        <div class="project-top"><span class="project-role" data-i18n="proj_4_role">Researcher / Author</span></div>
         <h3 data-i18n="proj_4_title">DRL Portfolio Optimization (MSc)</h3>
         <p class="desc" data-i18n="proj_4_desc">PPO agent optimizing Sharpe ratio with HMM-based regime detection, validated through robust backtests against benchmarks.</p>
-        <div class="project-viz"><svg viewBox="0 0 300 60"><polyline points="4,50 40,40 76,44 112,20 148,28 184,10 220,18 256,6 292,14" fill="none" stroke="#8B7CFF" stroke-width="1.5"/></svg></div>
+        <div class="project-thumb"><img src="assets/images/projects/drl-portfolio-optimization-thumbnail.webp" alt="DRL portfolio optimization research visual assembled from original notebook outputs" width="1600" height="900" loading="lazy" decoding="async"></div>
         <div class="tag-row"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">HMM</span></div>
-        <div class="project-foot"><div class="project-links"><a href="https://arxiv.org/pdf/2511.11481" target="_blank" rel="noopener" data-i18n="link_paper">Paper →</a></div></div>
+        <div class="project-foot"><div class="project-links"><a href="https://arxiv.org/pdf/2511.11481" target="_blank" rel="noopener" data-i18n="link_read_paper">Read paper</a></div></div>
       </article>
 
-      <article class="project-card">
-        <div class="project-top"><span class="project-idx">PROJECT / 05</span><span class="project-role" data-i18n="proj_5_role">Lead Researcher</span></div>
+      <article class="project-card" data-category="research">
+        <div class="project-top"><span class="project-role" data-i18n="proj_5_role">Lead Researcher</span></div>
         <h3 data-i18n="proj_5_title">AI-Powered Hydroponics Model</h3>
-        <p class="desc" data-i18n="proj_5_desc">Simulation-based feasibility study with NPV/ROI analysis and climate-aware AI modules.</p>
-        <div class="project-viz"><svg viewBox="0 0 300 60"><circle cx="40" cy="30" r="6" fill="none" stroke="#2EC4A6"/><circle cx="90" cy="20" r="6" fill="none" stroke="#2EC4A6"/><circle cx="140" cy="36" r="6" fill="none" stroke="#2EC4A6"/><circle cx="190" cy="18" r="6" fill="none" stroke="#2EC4A6"/><circle cx="240" cy="30" r="6" fill="none" stroke="#2EC4A6"/><line x1="46" y1="30" x2="84" y2="22" stroke="#1E2A38"/><line x1="96" y1="22" x2="134" y2="34" stroke="#1E2A38"/><line x1="146" y1="34" x2="184" y2="20" stroke="#1E2A38"/><line x1="196" y1="20" x2="234" y2="28" stroke="#1E2A38"/></svg></div>
-        <div class="tag-row"><span class="tag">SimPy</span><span class="tag">NumPy</span><span class="tag">Agent-based</span></div>
-        <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/hydroponics-sim" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div></div>
+        <p class="desc" data-i18n="proj_5_desc">Hydroponic simulation and financial feasibility modelling with NPV/ROI analysis. Baseline implemented; climate-aware AI planned.</p>
+        <div class="project-thumb"><img src="assets/images/projects/ai-hydroponics-model-thumbnail.webp" alt="Executed hydroponic model dashboard showing the implemented financial feasibility baseline" width="1600" height="900" loading="lazy" decoding="async"></div>
+        <div class="tag-row"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Plotly</span></div>
+        <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/ai-hydroponics" target="_blank" rel="noopener" data-i18n="link_private_repo">Private repository</a></div></div>
       </article>
 
-      <article class="project-card">
-        <div class="project-top"><span class="project-idx">PROJECT / 06</span><span class="project-role" data-i18n="proj_6_role">Data Scientist</span></div>
+      <article class="project-card" data-category="research">
+        <div class="project-top"><span class="project-role" data-i18n="proj_6_role">Data Scientist</span></div>
         <h3 data-i18n="proj_6_title">Sustainable Finance Risk Model</h3>
-        <p class="desc" data-i18n="proj_6_desc">ESG scoring, sentiment analysis, and regulatory risk forecasting for climate-aware portfolios.</p>
-        <div class="project-viz"><svg viewBox="0 0 300 60"><rect x="6" y="34" width="24" height="20" fill="none" stroke="#4DA3FF"/><rect x="40" y="20" width="24" height="34" fill="none" stroke="#4DA3FF"/><rect x="74" y="10" width="24" height="44" fill="none" stroke="#4DA3FF"/><rect x="108" y="26" width="24" height="28" fill="none" stroke="#4DA3FF"/><rect x="142" y="16" width="24" height="38" fill="none" stroke="#4DA3FF"/></svg></div>
-        <div class="tag-row"><span class="tag">NLP</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span></div>
-        <div class="project-foot"><div class="project-links"><a href="https://github.com/sabuniemmanuelc/sustainable-finance" target="_blank" rel="noopener" data-i18n="link_github">GitHub →</a></div></div>
+        <p class="desc" data-i18n="proj_6_desc">Research in progress on climate-aware portfolio risk. Concept preview illustrates carbon-intensity uncertainty and delayed disclosures.</p>
+        <div class="project-thumb"><img src="assets/images/projects/sustainable-finance-risk-model-thumbnail.webp" alt="Work-in-progress sustainable finance risk research concept with illustrative carbon intensity intervals and reporting vintages" width="1600" height="900" loading="lazy" decoding="async"></div>
+        <div class="tag-row"><span class="tag">Climate risk</span><span class="tag">Carbon intensity</span><span class="tag">RL</span></div>
+        <div class="project-foot"><div class="project-links"></div></div>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="about-photo">
+        <img src="assets/images/profile.jpeg" alt="Emmanuel Sabuni" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="about-text">
+      <span class="label" data-i18n="about_label">ABOUT ME</span>
+      <h2 class="about-title" data-i18n="about_heading">Research with purpose. Engineer with precision.</h2>
+      <p data-i18n="about_p1">I am an AI and Machine Learning researcher, Financial Engineering specialist, Software and Data Engineer, and technology entrepreneur.</p>
+      <p data-i18n="about_p2">With a Master's degree in Financial Engineering, a Bachelor's degree in Computer Science, and ongoing doctoral research in Artificial Intelligence and Machine Learning at East Siberia State University of Technology and Management, I bring together computational intelligence, quantitative finance and practical engineering.</p>
+      <p data-i18n="about_p3">My research explores deep reinforcement learning, intelligent decision-making, portfolio optimization, multivariate time-series analysis, sustainable finance and climate-related financial risks.</p>
+      <p data-i18n="about_p4">Beyond academia, I develop scalable software systems, data-driven solutions and enterprise applications that address real-world business challenges. Through Cog-Box Technologies, I pursue opportunities to translate research and emerging technologies into practical solutions.</p>
+      <div class="pill-group">
+        <span class="pill">Python</span>
+        <span class="pill">R</span>
+        <span class="pill">SQL</span>
+        <span class="pill">Java</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">React</span>
+        <span class="pill">Spring Boot</span>
+        <span class="pill">PyTorch</span>
+        <span class="pill">TensorFlow</span>
+        <span class="pill" data-i18n="cap_ai_2">Deep Reinforcement Learning</span>
+        <span class="pill" data-i18n="cap_fin_1">Quantitative Finance</span>
+        <span class="pill" data-i18n="skill_data">Data Engineering</span>
+        <span class="pill" data-i18n="skill_cloud">Cloud Computing</span>
+        <span class="pill" data-i18n="skill_stoch">Stochastic Modeling</span>
+      </div>
+      <div class="approach-box">
+        <span class="label" data-i18n="approach_label">MY APPROACH</span>
+        <h3 data-i18n="approach_heading">From research to real-world impact.</h3>
+        <p data-i18n="approach_text">I combine scientific inquiry, mathematical rigor and engineering pragmatism to solve complex problems. My approach emphasizes reproducible research, uncertainty-aware decision-making, robust system architecture and measurable outcomes.</p>
+        <p data-i18n="approach_p2">Whether developing intelligent algorithms, designing financial models or building enterprise systems, I prioritize reliability, transparency, scalability and long-term value.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="tech-grid">
+      <div class="tech-col">
+        <h4 data-i18n="tech_languages">LANGUAGES</h4>
+        <ul><li>Python</li><li>R</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>PHP</li><li>HTML / CSS</li></ul>
+      </div>
+      <div class="tech-col">
+        <h4 data-i18n="tech_ai_ml">AI / ML</h4>
+        <ul><li>Machine Learning</li><li>Deep Reinforcement Learning</li><li>PyTorch</li><li>TensorFlow</li><li>NLP</li><li>Scikit-learn</li></ul>
+      </div>
+      <div class="tech-col">
+        <h4 data-i18n="tech_data">DATA</h4>
+        <ul><li>Pandas</li><li>NumPy</li><li>MySQL / PostgreSQL</li><li>Airflow / Dagster</li><li>dbt / Spark</li><li>Data Cleaning &amp; Preprocessing</li><li>Data Visualization</li></ul>
+      </div>
+      <div class="tech-col">
+        <h4 data-i18n="tech_engineering">ENGINEERING</h4>
+        <ul><li>React</li><li>Spring Boot</li><li>Flutter</li><li>REST APIs</li><li>AWS / OCI / Azure</li></ul>
+      </div>
+      <div class="tech-col">
+        <h4 data-i18n="tech_finance">FINANCE</h4>
+        <ul><li>Stochastic Modeling</li><li>Derivative Pricing</li><li>Portfolio Management</li><li>Risk Management</li></ul>
+      </div>
     </div>
   </div>
 </section>
@@ -560,13 +524,13 @@
         <span class="note-tag" data-i18n="note_2_tag">SUSTAINABLE FINANCE · 02</span>
         <h3 data-i18n="note_2_title">Bringing ESG Signals into Risk Models</h3>
         <p data-i18n="note_2_desc">Notes on combining sentiment analysis and ESG scoring with regulatory-risk forecasting for climate-aware portfolios.</p>
-        <a href="https://github.com/sabuniemmanuelc/sustainable-finance" target="_blank" rel="noopener" data-i18n="link_view_github">View on GitHub →</a>
+        
       </article>
       <article class="note-card">
         <span class="note-tag" data-i18n="note_3_tag">APPLIED SIMULATION · 03</span>
         <h3 data-i18n="note_3_title">Modeling Hydroponic Farm Feasibility</h3>
         <p data-i18n="note_3_desc">Simulation and economic modeling behind an AI-assisted feasibility study for small-scale hydroponic farming.</p>
-        <a href="https://github.com/sabuniemmanuelc/hydroponics-sim" target="_blank" rel="noopener" data-i18n="link_view_github">View on GitHub →</a>
+        <a href="https://github.com/sabuniemmanuelc/ai-hydroponics" target="_blank" rel="noopener" data-i18n="link_private_repo">Private repository</a>
       </article>
     </div>
     <p class="notes-note" data-i18n="notes_note">More research notes and technical write-ups are planned for this section.</p>
@@ -581,30 +545,20 @@
       <h2 data-i18n="github_heading">Explore the code behind the research.</h2>
     </div>
     <div class="repo-grid">
-      <a class="repo-card" href="https://github.com/sabuniemmanuelc/portfolio_v1" target="_blank" rel="noopener">
-        <span class="repo-name">portfolio_v1</span>
+      <a class="repo-card" href="https://github.com/sabuniemmanuelc/alsabuni" target="_blank" rel="noopener">
+        <span class="repo-name">alsabuni</span>
         <span class="repo-desc" data-i18n="repo_1_desc">Personal portfolio site — HTML, CSS and JS.</span>
-        <span class="repo-lang"><span class="sw" style="background:#4DA3FF"></span>JavaScript</span>
+        <span class="repo-lang"><span class="sw" style="background:var(--accent)"></span>JavaScript</span>
       </a>
       <a class="repo-card" href="https://github.com/sabuniemmanuelc/shoe-boutique-system" target="_blank" rel="noopener">
         <span class="repo-name">shoe-boutique-system</span>
         <span class="repo-desc" data-i18n="repo_2_desc">POS &amp; order system with SMS updates and QR tracking.</span>
-        <span class="repo-lang"><span class="sw" style="background:#8B7CFF"></span>PHP</span>
-      </a>
-      <a class="repo-card" href="https://github.com/sabuniemmanuelc/national-courier" target="_blank" rel="noopener">
-        <span class="repo-name">national-courier</span>
-        <span class="repo-desc" data-i18n="repo_3_desc">Parcel routing &amp; tracking — React, Spring Boot, Flutter.</span>
-        <span class="repo-lang"><span class="sw" style="background:#2EC4A6"></span>Java</span>
-      </a>
-      <a class="repo-card" href="https://github.com/sabuniemmanuelc/sustainable-finance" target="_blank" rel="noopener">
-        <span class="repo-name">sustainable-finance</span>
-        <span class="repo-desc" data-i18n="repo_4_desc">ESG scoring and climate-aware risk modeling.</span>
-        <span class="repo-lang"><span class="sw" style="background:#4DA3FF"></span>Python</span>
+        <span class="repo-lang"><span class="sw" style="background:var(--research)"></span>PHP</span>
       </a>
       <a class="repo-card" href="https://github.com/sabuniemmanuelc/ai-hydroponics" target="_blank" rel="noopener">
-        <span class="repo-name">hydroponics-sim</span>
-        <span class="repo-desc" data-i18n="repo_5_desc">Agent-based simulation for hydroponic feasibility.</span>
-        <span class="repo-lang"><span class="sw" style="background:#4DA3FF"></span>Python</span>
+        <span class="repo-name">ai-hydroponics</span><span class="repo-desc" data-i18n="link_private_repo">Private repository</span>
+        <span class="repo-desc" data-i18n="repo_5_desc">Hydroponic simulation and financial feasibility modelling with NPV/ROI analysis. Baseline implemented; climate-aware AI planned.</span>
+        <span class="repo-lang"><span class="sw" style="background:var(--accent)"></span>Python</span>
       </a>
       <a class="repo-card" href="https://github.com/sabuniemmanuelc" target="_blank" rel="noopener">
         <span class="repo-name" data-i18n="repo_view_all">View all repositories →</span>
@@ -692,7 +646,7 @@
 <footer>
   <div class="wrap footer-inner">
     <div>
-      <div class="footer-brand">EMMANUEL SABUNI</div>
+      <div class="footer-brand">Emmanuel Sabuni</div>
       <div class="footer-tag" data-i18n="footer_tagline">AI Researcher · Financial Engineer · Software &amp; Data Engineer</div>
     </div>
     <div class="footer-links">
@@ -701,6 +655,7 @@
       <a href="https://github.com/sabuniemmanuelc" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/sabuniemmanuelc" target="_blank" rel="noopener">LinkedIn</a>
       <a href="assets/files/SabuniEmmanuelResume.pdf" target="_blank" rel="noopener">CV</a>
+      <a href="#education" data-i18n="nav_education">Education</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </div>
     <div class="footer-copy">© 2026 Emmanuel Sabuni</div>
